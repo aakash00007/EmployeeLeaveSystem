@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="EmployeeLeave.Api/EmployeeLeave.Api.csproj" />
+  <Project Path="EmployeeLeave.Application/EmployeeLeave.Application.csproj" />
+  <Project Path="EmployeeLeave.Common/EmployeeLeave.Common.csproj" />
+  <Project Path="EmployeeLeave.Data/EmployeeLeave.Data.csproj" />
+  <Project Path="EmployeeLeave.Domain/EmployeeLeave.Domain.csproj" />
+  <Project Path="EmployeeLeave.Identity/EmployeeLeave.Identity.csproj" />
+  <Project Path="EmployeeLeave.Web/EmployeeLeave.Web.csproj" />
+</Solution>
